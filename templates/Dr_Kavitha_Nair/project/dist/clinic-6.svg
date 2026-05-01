@@ -1,0 +1,31 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#f8fafc"/>
+  <rect x="20" y="20" width="360" height="260" fill="#e2e8f0" rx="10"/>
+  <!-- Reception Counter -->
+  <rect x="100" y="180" width="200" height="50" fill="#2dd4bf" rx="5"/>
+  <rect x="120" y="190" width="160" height="30" fill="#f8fafc" rx="3"/>
+  <!-- Computers -->
+  <rect x="130" y="195" width="30" height="20" fill="#64748b" rx="2"/>
+  <rect x="170" y="195" width="30" height="20" fill="#64748b" rx="2"/>
+  <rect x="210" y="195" width="30" height="20" fill="#64748b" rx="2"/>
+  <!-- Waiting Chairs -->
+  <rect x="60" y="220" width="25" height="30" fill="#64748b" rx="3"/>
+  <rect x="90" y="220" width="25" height="30" fill="#64748b" rx="3"/>
+  <rect x="315" y="220" width="25" height="30" fill="#64748b" rx="3"/>
+  <rect x="345" y="220" width="25" height="30" fill="#64748b" rx="3"/>
+  <!-- Coffee Table -->
+  <rect x="180" y="240" width="40" height="20" fill="#8b5cf6" rx="3"/>
+  <!-- Magazines -->
+  <rect x="185" y="235" width="8" height="12" fill="#ef4444"/>
+  <rect x="195" y="235" width="8" height="12" fill="#2dd4bf"/>
+  <rect x="205" y="235" width="8" height="12" fill="#fbbf24"/>
+  <!-- Signage -->
+  <rect x="160" y="100" width="80" height="30" fill="#1e293b" rx="5"/>
+  <text x="200" y="118" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Welcome</text>
+  <!-- Plants -->
+  <rect x="30" y="150" width="12" height="25" fill="#10b981"/>
+  <circle cx="36" cy="145" r="10" fill="#10b981"/>
+  <rect x="358" y="150" width="12" height="25" fill="#10b981"/>
+  <circle cx="364" cy="145" r="10" fill="#10b981"/>
+  <text x="200" y="280" text-anchor="middle" fill="#1e293b" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Reception Area</text>
+</svg>

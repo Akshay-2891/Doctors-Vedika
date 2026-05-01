@@ -1,0 +1,21 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#f8fafc"/>
+  <rect x="20" y="20" width="360" height="260" fill="#e2e8f0" rx="10"/>
+  <!-- Examination Table -->
+  <rect x="150" y="150" width="100" height="40" fill="#2dd4bf" rx="5"/>
+  <rect x="140" y="190" width="120" height="10" fill="#14b8a6"/>
+  <!-- Medical Equipment -->
+  <rect x="80" y="100" width="40" height="60" fill="#64748b" rx="3"/>
+  <circle cx="100" cy="90" r="8" fill="#ef4444"/>
+  <rect x="280" y="100" width="40" height="60" fill="#64748b" rx="3"/>
+  <rect x="285" y="105" width="30" height="3" fill="#2dd4bf"/>
+  <rect x="285" y="115" width="30" height="3" fill="#2dd4bf"/>
+  <rect x="285" y="125" width="30" height="3" fill="#2dd4bf"/>
+  <!-- Medical Cart -->
+  <rect x="50" y="180" width="30" height="40" fill="#94a3b8" rx="3"/>
+  <rect x="45" y="175" width="40" height="5" fill="#64748b"/>
+  <!-- Sink -->
+  <rect x="300" y="200" width="50" height="30" fill="#cbd5e1" rx="5"/>
+  <circle cx="315" cy="215" r="3" fill="#2dd4bf"/>
+  <text x="200" y="280" text-anchor="middle" fill="#1e293b" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Examination Room</text>
+</svg>

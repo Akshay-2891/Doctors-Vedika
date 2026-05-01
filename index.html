@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/png" href="images/logo.png"  />
+    <meta charset="UTF-8" />
+    <script
+      src="https://kit.fontawesome.com/9dd45065e3.js"
+      crossorigin="anonymous"
+    ></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doctors Vedika</title>
+
+    <!-- Google Font (Portfolio Style) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav> 
+        <div class="logo">
+          <img src="images/logo.png" alt="Doctors Vedika Logo" />
+        
+        </div>
+        <ul>
+          <li ><a href="index.html">Home</a></li>
+          <li ><a href="#visual">Visual Layouts</a></li>
+          <li ><a href="#why">Why Choose Us?</a></li>
+          <li ><a href="#achievements">Knowledge Hub</a></li>
+         
+        </ul>
+      </nav>
+      <!-- theme toggle button -->
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-sun"></i>
+      </button>
+    </header>
+
+    <section class="intro-section">
+      <video class="bg-video" autoplay muted loop>
+        <source src="video/DNA1.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+
+      <div class="intro-content">
+        <h1>Doctors Dashboard</h1>
+        <p>
+          Building trust has always been the heart of the doctor–patient
+          relationship, but today that trust often begins online. Patients
+          search for doctors, read reviews, and study credentials long before
+          visiting a clinic. A strong digital presence ensures your expertise is
+          visible when people need guidance most. Through a professional website
+          and thoughtful content, doctors can share accurate information, reduce
+          anxiety, and build credibility. In today’s digital world, being
+          present online is not optional—it is essential to modern medical
+          practice.
+        </p>
+      </div>
+    </section>
+
+    <!-- Background Glow -->
+    <div class="bg-glow"></div>
+
+    <!-- Header -->
+    <header id="visual" class="top-bar">
+      <h1>Visual Layouts</h1>
+      <p>Professional Medical Profiles</p>
+    </header>
+
+    <!-- Search & Filter Section
+    <div class="search-filter-section">
+       Search Bar -->
+    <!--   <div class="search-section">
+        <input
+          type="text"
+          id="searchInput"
+          class="search-bar"
+          placeholder="Search doctors by name..."
+        />
+      </div> -->
+
+    <!-- Filters Section
+      <div class="filters-section">
+        <div class="filter-group">
+          <label for="specializationFilter">Specialization</label>
+          <select id="specializationFilter">
+            <option value="">All Specializations</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="locationFilter">Location</label>
+          <select id="locationFilter">
+            <option value="">All Locations</option>
+          </select>
+        </div>
+
+       <div class="filter-group">
+  <div class="filter-wrapper">
+    <button id="filterBtn" class="filter-btn">
+      <i class="fa-solid fa-filter"></i> 
+    </button>
+
+    <div id="filterDropdown" class="filter-dropdown">
+      <div class="filter-option" data-type="reviews">
+        Most Reviewed
+      </div>
+      <div class="filter-option" data-type="experience">
+        Most Experienced
+      </div>
+    </div>
+  </div>
+</div> -->
+    <!-- Doctor Cards Container -->
+    <!-- <div id="doctorContainer" class="doctor-container"></div>
+      </div> -->
+
+    <div class="specialization-filters">
+      <button class="filter-btn">All Specializations</button>
+      <button class="filter-btn">Cardiologist</button>
+      <button class="filter-btn">Dermatologist</button>
+      <button class="filter-btn">Gastroenterologist</button>
+      <button class="filter-btn">Gynecologist</button>
+      <button class="filter-btn">Neurologist</button>
+    </div>
+    <div class="specialization-filters">
+      <button class="filter-btn">Most Experienced</button>
+    </div>
+
+    <section class="cards-wrapper">
+      <div
+        class="doctor-item"
+        data-specialization="Gastroenterologist"
+        data-experience="18"
+      >
+        <div class="doctor-card">
+          <img src="images/Narayana_Rao.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Narayana Rao</h3>
+              <p>Gastroenterologist</p>
+            </div>
+
+            <!-- <a href="https://dr-arjun-mehta.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Narayana_Rao/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="Pediatric Urology"
+        data-experience="22"
+      >
+        <div class="doctor-card">
+          <img src="images/Chandrashekaram.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. V.V.S Chandrasekharam</h3>
+              <p>Pediatric Urology & Minimal Access Surgery</p>
+            </div>
+
+            <!-- <a href="https://dr-arjun-mehta.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_VVS_Chandrasekharam/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="Pediatric Urology"
+        data-experience="16"
+      >
+        <div class="doctor-card">
+          <img src="images/Kirthi_Paladugu.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Kirthi Paladugu</h3>
+              <p>Pediatric Urology & Minimal Access Surgery</p>
+            </div>
+
+            <!-- <a href="https://dr-arjun-mehta.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Kirthi_Paladugu/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="Pulmonologist"
+        data-experience="14"
+      >
+        <div class="doctor-card">
+          <img src="images/Dr_Vijay_Kumar.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Chennamchetty Vijay Kumar</h3>
+              <p>Pulmonologist</p>
+            </div>
+
+            <!-- <a href="https://dr-arjun-mehta.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Chennamchetty_Vijay _Kumar/project/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="doctor-item">
+        <div class="doctor-card">
+          <img src="images/Akshay_M.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Akshay Mailugonda</h3>
+              <p>Senior Consultant & Epidemiologist</p>
+            </div>
+
+            <a href="https://akshaymailugonda.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+            <a href="templates/Dr_Akshay_M/project/out/index.html" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+          </div>
+        </div>
+      </div> -->
+
+      <div
+        class="doctor-item"
+        data-specialization="Oncologist"
+        data-experience="25"
+      >
+        <div class="doctor-card">
+          <img src="images/Dr_Simhadri.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Simhadri Chandrasekhar Rao</h3>
+              <p>Oncologist</p>
+            </div>
+
+            <!-- <a href="https://dr-anitha-rao.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Simhadri/project/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="Gynecologist"
+        data-experience="19"
+      >
+        <div class="doctor-card">
+          <img src="images/Anitha_Rao.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Anitha Rao</h3>
+              <p>Gynecologist & Obstetrician</p>
+            </div>
+
+            <!-- <a href="https://dr-anitha-rao.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Anitha_Rao/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="Gynecologist"
+        data-experience="17"
+      >
+        <div class="doctor-card">
+          <img src="images/Gyaneshwari.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Gyaneshwari</h3>
+              <p>Obstetrician & Gynecologist</p>
+            </div>
+
+            <!-- <a href="https://gyaneshwari.netlify.app" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Gyaneshwari/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="ENT Specialist"
+        data-experience="12"
+      >
+        <div class="doctor-card">
+          <img src="images/kavithaNair.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Kavitha Nair</h3>
+              <p>ENT Specialist</p>
+            </div>
+
+            <!-- <a href="https://dr-kavitha-nair.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Kavitha_Nair/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="Pathologist"
+        data-experience="10"
+      >
+        <div class="doctor-card">
+          <img src="images/ManikanthBorra.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Manikanth Borra</h3>
+              <p>Pathologist</p>
+            </div>
+
+            <!-- <a href="https://manikanth-borra.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Manikanth_Borra/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="Cardiologist"
+        data-experience="24"
+      >
+        <div class="doctor-card">
+          <img src="images/Manu_Mansoor.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Manu Mansoor</h3>
+              <p>Certified Cardiologist</p>
+            </div>
+
+            <a
+              href="templates/Dr_Manu_Mansoor/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+            <!-- <a href="https://dr-manu-mansoor.netlify.app" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="Neurologist"
+        data-experience="15"
+      >
+        <div class="doctor-card">
+          <img src="images/Subha_Rayudu.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Subha Rayudu</h3>
+              <p>Neurologist</p>
+            </div>
+
+            <!-- <a href="https://subharayudu.netlify.app" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Subha_Rayudu/project/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="General Medicine"
+        data-experience="13"
+      >
+        <div class="doctor-card">
+          <img src="images/Priya_Sharma.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Priya Sharma</h3>
+              <p>MD General Medicine</p>
+            </div>
+
+            <!-- <a href="https://dr-priya-sharma.netlify.app" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Priya_Sharma/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="doctor-item">
+        <div class="doctor-card">
+          <img src="images/Rajesh_Kumar.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Rajesh Kumar</h3>
+              <p>Senior Consultant Cardiologist</p>
+            </div>
+
+            <a href="https://rajeshkumardoc.netlify.app" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+            <a href="templates/Dr_Rajesh_Kumar/project/dist/index.html" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- <div class="doctor-item">
+        <div class="doctor-card">
+          <img src="images/RamaNaidu.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Rama Naidu</h3>
+              <p>Physiotherapist</p>
+            </div>
+
+            <a href="https://dr-rama-naidu.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+            <a href="templates/Dr_Rama_Naidu/project/dist/index.html" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- <div class="doctor-item">
+        <div class="doctor-card">
+          <img src="images/RanveerVijay.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Ranveer Vijay</h3>
+              <p>Cardiologist & Internal Medical Consultant</p>
+            </div>
+
+            <a href="https://ranveer-vijay.netlify.app" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+            <a href="templates/Dr_Ranveer_Vijay/project/dist/index.html" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- <div class="doctor-item">
+        <div class="doctor-card">
+          <img src="images/RajaSrivastav.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Raja Srivastav</h3>
+              <p>Transplant Pulmonologist</p>
+            </div>
+
+            <a href="https://dr-raja-srivastav.netlify.app/" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+            <a href="templates/Dr_Raja_Srivastav/project/dist/index.html" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+          </div>
+        </div>
+      </div> -->
+
+      <div
+        class="doctor-item"
+        data-specialization="Dermatologist"
+        data-experience="16"
+      >
+        <div class="doctor-card">
+          <img src="images/Neha_Iyer.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Neha Iyer</h3>
+              <p>Dermatologist</p>
+            </div>
+
+            <!-- <a href="https://dr-neha-iyer.netlify.app" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Neha_Iyer/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="doctor-item"
+        data-specialization="Orthodontist"
+        data-experience="11"
+      >
+        <div class="doctor-card">
+          <img src="images/Sudeep_Battacharya.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Sudeep Battacharya</h3>
+              <p>Orthodontist</p>
+            </div>
+
+            <!-- <a href="" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Sudeep_Battacharya/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+          </div>
+        </div>
+      </div>
+      <div
+        class="doctor-item"
+        data-specialization="Cardiologist"
+        data-experience="20"
+      >
+        <div class="doctor-card">
+          <img src="images/Sushmitha_Reddy.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Sushmitha Reddy</h3>
+              <p>Cardiac Specialist</p>
+            </div>
+
+            <!-- <a href="https://dr-sushmitha-reddy.netlify.app" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a> -->
+            <a
+              href="templates/Dr_Sushmitha_Reddy/project/dist/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="preview-btn"
+              >Preview</a
+            >
+
+            <script>
+              function checkPreview(url) {
+                fetch(url, { method: "HEAD" })
+                  .then((res) => {
+                    if (!res.ok) alert("Preview page not found!");
+                  })
+                  .catch(() => alert("Preview not available yet"));
+                return true;
+              }
+            </script>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="doctor-item">
+        <div class="doctor-card">
+          <img src="images/Vinayak_Sagar.png" alt="Doctor" />
+          <div class="card-footer">
+            <div class="doctor-info">
+              <h3>Dr. Vinayak Sagar</h3>
+              <p>Neuropsychiatrist</p>
+            </div>
+
+            <a href="https://vinayaksagar.netlify.app" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+            <a href="templates/Dr_Sushmitha_Reddy/project/dist/index.html" target="_blank" rel="noopener noreferrer" class="preview-btn">Preview</a>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- Duplicate cards as per your existing Doctors_Index -->
+    </section>
+
+    <section>
+      <div class="Doctor-collaborators">
+        <h1>Why Do You Choose Us?</h1>
+        <br />
+        <p>
+          We combine proven medical expertise with a patient-first philosophy to
+          deliver trusted, ethical, and evidence-based care. Our platform
+          ensures transparency through verified credentials, real patient
+          outcomes, and accessible digital services for seamless appointment
+          booking and communication. Beyond treatment, we focus on education,
+          awareness, and community impact—empowering patients with reliable
+          information and compassionate guidance at every step of their health
+          journey.
+        </p>
+      </div>
+      <section id="why" class="why-section">
+        <div class="cards-container">
+          <div class="card">
+            <img src="./images/Home_Image_5.jpg" alt="Verified Expertise" />
+            <div class="card-content">
+              <h2>Verified Expertise</h2>
+              <p>
+                Trusted doctors with verified credentials and proven clinical
+                excellence.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/img2.png" alt="Digital Accessibility" />
+            <div class="card-content">
+              <h2>Digital Accessibility</h2>
+              <p>
+                Easy online presence that makes healthcare accessible anytime.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/img5.png" alt="Live Analytics" />
+            <div class="card-content">
+              <h2>Live Analytics</h2>
+              <p>
+                Track growth, engagement, and booking conversions in real time.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/img6.png" alt="Recognition & Awards" />
+            <div class="card-content">
+              <h2>Recognition & Awards</h2>
+              <p>
+                Showcasing achievements that strengthen professional
+                credibility.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/img9.png" alt="Professional Management" />
+            <div class="card-content">
+              <h2>Professional Management</h2>
+              <p>Complete digital management while doctors focus on care.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/img10.jpg" alt="Long-Term Vision" />
+            <div class="card-content">
+              <h2>Long-Term Vision</h2>
+              <p>Transforming doctors into trusted thought leaders.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section>
+      <div class="Doctor-collaborators">
+        <h3>Doctors Collaborators</h3>
+        <p>
+          We are grateful to the following doctors for their collaboration and
+          support in creating this Doctors Dashboard. Their expertise and
+          willingness to share their profiles have been invaluable in making
+          this project a success. Thank you for your contribution to this
+          initiative!
+        </p>
+      </div>
+
+      <div class="collaborators-scroll-container">
+        <marquee behavior="onloop" direction="left" scrollamount="10">
+          <div class="collaborators">
+            <div>
+              <img
+                src="templates/Dr_Kirthi_Paladugu/project/dist/assets/D2_pic-2_1768991633797-DON6dz_Z.png"
+                alt="Dr. Kirthi Paladugu"
+              />
+              <p>Dr. Kirthi Paladugu</p>
+            </div>
+            <div>
+              <img
+                src="templates/Dr_VVS_Chandrasekharam/project/dist/doctor-portrait.jpg"
+                alt="Dr. VVS Chandra Sekharam"
+              />
+              <p>Dr. Chandra Sekharam</p>
+            </div>
+            <div>
+              <img
+                src="templates/Dr_Chennamchetty_Vijay _Kumar/project/Doctors.png"
+                alt="Dr. Chennamchetty Vijay Kumar"
+              />
+              <p>Dr. C. Vijay Kumar</p>
+            </div>
+            <div>
+              <img
+                src="https://cdn.hexahealth.com/Image/webp/480x480/1732950562890-143151035.webp"
+                alt="Dr. Simhadri Chandrasekhar Rao"
+              />
+              <p>Dr. S. Chandrasekhar Rao</p>
+            </div>
+            <div>
+              <img
+                src="templates/Dr_Manikanth_Borra/project/dist/assets/doctor-image-CsCvh3Hf.jpg"
+                alt="Dr. Manikanth Borra"
+              />
+              <p>Dr. Manikanth Borra</p>
+            </div>
+            <div>
+              <img
+                src="templates/Dr_Narayana_Rao/project/dist/assets/Dr__DVL_Narayana_Rao-Picsart-AiImageEnhancer-Picsart-AiImageEn_1768912505337-D8JC_uMy.png"
+                alt="Dr. Narayana Rao"
+              />
+              <p>Dr. Narayana Rao</p>
+            </div>
+            <div>
+              <img
+                src="templates/Dr_Gyaneshwari/project/dist/assets/indian-female-doctor-indian-nurse_714173-207-BXsNuoGg.avif"
+                alt="Dr. Gyaneshwari"
+              />
+              <p>Dr. Gyaneshwari</p>
+            </div>
+            <div>
+              <img
+                src="templates/Dr_Brundavani_Kumari/project/dist/assets/professional_female_doctor_portrait-Bw7ctzkK.png"
+                alt="Dr. Brundavani Kumari"
+              />
+              <p>Dr. Brundavani Kumari</p>
+            </div>
+            <div>
+              <img
+                src="templates/Dr_Ranveer_Vijay/project/dist/assets/doctor-BmBOYNFo.png"
+                alt="Dr. Ranveer Vijay"
+              />
+              <p>Dr. Ranveer Vijay</p>
+            </div>
+            <div>
+              <img
+                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&h=750&fit=crop&crop=face"
+                alt="Dr. Subha Rayudu"
+              />
+              <p>Dr. Subha Rayudu</p>
+            </div>
+            <div>
+              <img
+                src="templates/Dr_Sudeep_Battacharya/project/dist/assets/doctor-DalZzgX3.png"
+                alt="Dr. Sudeep Battacharya"
+              />
+              <p>Dr. Sudeep Battacharya</p>
+            </div>
+          </div>
+        </marquee>
+      </div>
+    </section>
+
+    <section class="dashboard-slider">
+      <div class="Doctor-collaborators">
+        <h2>Unified Digital Presence for Doctors</h2>
+        <br />
+        <p>
+          We manage a centralized social media ecosystem where all our partnered
+          doctors are featured under one trusted platform. From clinical
+          insights and learning sessions to recent achievements and awareness
+          campaigns, every update is professionally curated and published. Our
+          team ensures consistent branding, educational value, and engagement
+          across YouTube and Instagram. This unified strategy strengthens
+          visibility, credibility, and patient trust for every collaborating
+          doctor.
+        </p>
+      </div>
+      <div class="Dashboard-images">
+        <button class="slider-btn prev">&#10094;</button>
+        <div class="slider">
+           <img
+            src="images/Dashboard2.png"
+            alt="Dashboard2"
+          />
+          <img
+            src="images/Dashboard1.png"
+            alt="Dashboard1"
+          />
+          <img
+            src="images/Dashboard3.jpg"
+            alt="Dashboard3"
+          />
+          
+        </div>
+        <button class="slider-btn next">&#10095;</button>
+      </div>
+    </section>
+
+    <section id="achievements" class="Doctor-collaborators">
+      <div>
+        <h2>Knowledge Hub & Achievements</h2><br>
+
+        <p>
+          Here it highlights the latest updates, medical articles, research
+          contributions, and professional achievements from our collaborating
+          doctors. From conference appearances and certifications to awareness
+          initiatives and published insights, we keep our community informed
+          about meaningful milestones and ongoing advancements in healthcare.
+        </p>
+      </div>
+    <div class="knowledge-content">
+        <div class="achievement-cards">
+          <div class="achievement-card">
+            
+            <h3>Medical Articles</h3>
+            <p>Expert insights and clinical perspectives shared through published articles and research papers.</p>
+          </div>
+          <div class="achievement-card">
+           
+            <h3>Certifications</h3>
+            <p>Professional credentials and specialized training recognized by leading medical institutions.</p>
+          </div>
+          <div class="achievement-card">
+            
+            <h3>Conference Speakers</h3>
+            <p>Featured presentations at major medical conferences and health awareness seminars.</p>
+          </div>
+          <div class="achievement-card">
+            
+            <h3>Awards & Recognition</h3>
+            <p>Honors and accolades for excellence in healthcare delivery and patient care innovation.</p>
+          </div>
+          <div class="achievement-card">
+            
+            <h3>Research Contributions</h3>
+            <p>Original research studies advancing medical knowledge and clinical practice standards.</p>
+          </div>
+          <div class="achievement-card">
+           
+            <h3>Community Initiatives</h3>
+            <p>Health awareness campaigns and community outreach programs promoting preventive care.</p>
+          </div>
+        </div>
+    </section>
+
+   
+
+    <script src="script.js"></script>
+    <div class="cursor-glow"></div>
+
+    <audio id="hover-sound" src="hover.mp3"></audio>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-top">
+        <h4>&copy; 2026 DoctorsVedika . All rights reserved.</h4><br><hr>
+      </div>
+      <div class="footer-container">
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+          <p>123 Health St., Wellness City</p>
+          <p>Email: info@doctorsdashboard.com</p>
+          <p>Phone: +1 (800) 123-4567</p>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#visual">Visual Layouts</a></li>
+            <li><a href="#why">Why Choose Us</a></li>
+            <li><a href="#achievements">Knowledge &amp; Achievements</a></li> 
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+           <a href="https://www.linkedin.com/company/doctorsdashboard" target="_blank"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+           <a href="https://www.instagram.com/DoctorsDashboard" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+        </div>
+        <div class="footer-logo">
+          <img src="images/logo.png" alt="DoctorsVedika Logo">
+        </div>
+        <div class="footer-action">
+          <!-- <a href="https://wa.me/18001234567?text=Hello%20Doctors%20Dashboard%2C%20I%20would%20like%20to%20approach%20you." target="_blank" class="whatsapp-btn">
+            Apply
+          </a> -->
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

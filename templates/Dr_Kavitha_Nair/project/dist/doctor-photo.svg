@@ -1,0 +1,78 @@
+<svg width="500" height="600" viewBox="0 0 500 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ecfdf5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="coatGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2dd4bf;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#14b8a6;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="faceGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fdbcb4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5a97f;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="600" fill="url(#bgGradient)"/>
+
+  <!-- Doctor's Coat -->
+  <path d="M160 130 L340 130 L330 550 L170 550 Z" fill="url(#coatGradient)"/>
+  <path d="M200 130 L300 130 L290 180 L210 180 Z" fill="#ffffff" opacity="0.9"/>
+  <rect x="240" y="200" width="20" height="60" fill="#dc2626"/>
+  <rect x="230" y="210" width="40" height="20" fill="#dc2626"/>
+
+  <!-- Face -->
+  <circle cx="250" cy="180" r="65" fill="url(#faceGradient)"/>
+  <ellipse cx="250" cy="170" rx="60" ry="55" fill="url(#faceGradient)"/>
+
+  <!-- Hair -->
+  <path d="M190 145 Q250 115 310 145 Q310 165 295 160 Q250 135 205 160 Q190 165 190 145 Z" fill="#2d3748"/>
+  <path d="M195 150 Q250 125 305 150 Q305 155 250 140 Q195 155 195 150 Z" fill="#1a202c"/>
+
+  <!-- Eyes -->
+  <ellipse cx="230" cy="165" rx="8" ry="6" fill="#ffffff"/>
+  <ellipse cx="270" cy="165" rx="8" ry="6" fill="#ffffff"/>
+  <circle cx="232" cy="165" r="3.5" fill="#2d3748"/>
+  <circle cx="272" cy="165" r="3.5" fill="#2d3748"/>
+  <path d="M225 160 Q230 158 235 160" stroke="#2d3748" stroke-width="1" fill="none"/>
+  <path d="M265 160 Q270 158 275 160" stroke="#2d3748" stroke-width="1" fill="none"/>
+
+  <!-- Eyebrows -->
+  <path d="M220 155 Q230 152 240 155" stroke="#2d3748" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M260 155 Q270 152 280 155" stroke="#2d3748" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <ellipse cx="250" cy="180" rx="3" ry="8" fill="#e8a085"/>
+  <path d="M248 175 L252 175" stroke="#e8a085" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- Mouth -->
+  <path d="M240 195 Q250 200 260 195" stroke="#c53030" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M245 197 Q250 199 255 197" stroke="#c53030" stroke-width="1" fill="none" stroke-linecap="round"/>
+
+  <!-- Stethoscope -->
+  <circle cx="200" cy="250" r="12" fill="#64748b"/>
+  <circle cx="300" cy="250" r="12" fill="#64748b"/>
+  <path d="M212 250 L288 250" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M200 238 L185 223" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="180" cy="218" r="6" fill="#2dd4bf"/>
+  <rect x="175" y="213" width="10" height="10" fill="#2dd4bf" rx="2"/>
+
+  <!-- Name Badge -->
+  <rect x="220" y="280" width="60" height="22" fill="#1e293b" rx="11"/>
+  <text x="250" y="294" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="9" font-weight="bold">Dr. Vijay</text>
+
+  <!-- Hands -->
+  <ellipse cx="185" cy="320" rx="18" ry="32" fill="url(#faceGradient)"/>
+  <ellipse cx="315" cy="320" rx="18" ry="32" fill="url(#faceGradient)"/>
+  <ellipse cx="185" cy="335" rx="8" ry="12" fill="#fdbcb4"/>
+  <ellipse cx="315" cy="335" rx="8" ry="12" fill="#fdbcb4"/>
+
+  <!-- Professional Text -->
+  <text x="250" y="450" text-anchor="middle" fill="#1e293b" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Adbhut Vijay</text>
+  <text x="250" y="475" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="14">MD, Cardiologist</text>
+  <text x="250" y="500" text-anchor="middle" fill="#2dd4bf" font-family="Arial, sans-serif" font-size="12" font-weight="bold">15+ Years Experience</text>
+  <text x="250" y="520" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="12">5000+ Patients Treated</text>
+  <text x="250" y="540" text-anchor="middle" fill="#10b981" font-family="Arial, sans-serif" font-size="12" font-weight="bold">25+ Awards & Honors</text>
+</svg>
